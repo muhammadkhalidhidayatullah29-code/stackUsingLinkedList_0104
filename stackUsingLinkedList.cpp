@@ -70,3 +70,5 @@ public:
     }
 };
 
+int main()
+{
